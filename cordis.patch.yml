@@ -1,0 +1,4 @@
+# Compact provider usage bars in the conversation header.
+- insert:
+    - id: usage-header
+      name: '@local/dsh-usage-header'
